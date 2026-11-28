@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.sw01.connect'; compileSdk 35
+ defaultConfig { applicationId 'com.sw01.connect'; minSdk 31; targetSdk 34; versionCode 1; versionName '0.1' }
+}
